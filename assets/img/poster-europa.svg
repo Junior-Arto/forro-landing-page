@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Pôster abstrato: travessia pela Europa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#F0E6D3"/>
+      <stop offset="1" stop-color="#D6C3A2"/>
+    </linearGradient>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#A8461F" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="560" cy="310" r="180" fill="#C2552C"/>
+  <circle cx="560" cy="310" r="180" fill="none" stroke="#A8461F" stroke-opacity="0.4" stroke-width="1.5"/>
+  <g fill="none" stroke="#26332A" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round">
+    <path d="M110 820C260 760 300 620 420 540S600 420 700 240"/>
+  </g>
+  <g fill="#26332A">
+    <circle cx="110" cy="820" r="7"/>
+    <circle cx="420" cy="540" r="7"/>
+    <circle cx="700" cy="240" r="7"/>
+  </g>
+  <g stroke="#26332A" stroke-opacity="0.22" stroke-width="1">
+    <path d="M90 900H330"/>
+    <path d="M90 918H260"/>
+    <path d="M90 936H300"/>
+  </g>
+  <rect width="800" height="1000" filter="url(#noise)" opacity="0.14" style="mix-blend-mode:multiply"/>
+</svg>
